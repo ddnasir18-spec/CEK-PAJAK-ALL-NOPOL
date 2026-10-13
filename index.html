@@ -280,10 +280,10 @@
     <header class="header">
         <div class="logo">
             <h1>🚗 CekPajak<span>.id</span></h1>
-            <p>20 Provinsi · Web & Play Store</p>
+            <p>22 Provinsi · Web & Play Store</p>
         </div>
         <div class="header-actions">
-            <div class="stats-badge">📋 <span id="totalProvinsi">20</span></div>
+            <div class="stats-badge">📋 <span id="totalProvinsi">22</span></div>
             <button class="theme-toggle" id="themeToggle">🌙</button>
         </div>
     </header>
@@ -339,10 +339,12 @@
                 { id: 14, name: 'Sulawesi Utara', emoji: '🌊', kode: 'DB', kodeDesc: 'Manado', url: 'https://bapenda.sulutprov.go.id/cekpajak', desc: 'Info pajak kendaraan Sulut', shortcut: 'r', type: 'web' },
                 { id: 15, name: 'Bali', emoji: '🌺', kode: 'DK', kodeDesc: 'Denpasar, Badung', url: 'https://portal.bpdbali.id/infosamsat/', desc: 'Info pajak kendaraan Bali', shortcut: 't', type: 'web' },
                 { id: 16, name: 'Sumatera Utara', emoji: '🏝️', kode: 'BK', kodeDesc: 'Medan, Deli Serdang', url: 'https://bapenda.sumutprov.go.id/website/cek-pajak', desc: 'Info pajak kendaraan Sumut', shortcut: 'y', type: 'web' },
-                { id: 17, name: 'Sulawesi Selatan', emoji: '🦐', kode: 'DD, DP, DW', kodeDesc: 'Makassar, Parepare', url: 'https://play.google.com/store/apps/details?id=id.go.sulsel.bapenda.basulmobile&hl=id', desc: '⚠️ Cek via web belum tersedia. Gunakan aplikasi Basul Mobile.', shortcut: 'u', type: 'playstore' },
+                { id: 17, name: 'Sulawesi Selatan', emoji: '🦐', kode: 'DD, DP, DW', kodeDesc: 'Makassar, Parepare', url: 'https://play.google.com/store/apps/details?id=com.bapendamobilets&hl=id', desc: '⚠️ Cek via web belum tersedia. Gunakan aplikasi Bapenda Sulsel Mobile.', shortcut: 'u', type: 'playstore' },
                 { id: 18, name: 'Jawa Tengah', emoji: '🏛️', kode: 'H, AA, AD, R, K, G', kodeDesc: 'Semarang, Solo, Pekalongan', url: 'https://play.google.com/store/apps/details?id=com.jatengprov.bapenda.newsakpole&hl=id', desc: '⚠️ Cek via web belum tersedia. Gunakan aplikasi New Sakpole.', shortcut: 'i', type: 'playstore' },
                 { id: 19, name: 'Kalimantan Utara', emoji: '🌲', kode: 'KU', kodeDesc: 'Tarakan, Bulungan, Nunukan', url: 'https://play.google.com/store/apps/details?id=bapenda.kaltaraprov.esamsatku&hl=id', desc: '⚠️ Cek via web belum tersedia. Gunakan aplikasi eSamsatku.', shortcut: 'o', type: 'playstore' },
-                { id: 20, name: 'Kalimantan Selatan', emoji: '⛏️', kode: 'DA', kodeDesc: 'Banjarmasin, Banjarbaru', url: 'https://play.google.com/store/apps/details?id=com.bapendakalselprov.infopajak_mobile&hl=id', desc: '⚠️ Cek via web belum tersedia. Gunakan aplikasi Info Pajak Kalsel.', shortcut: 'p', type: 'playstore' }
+                { id: 20, name: 'Kalimantan Selatan', emoji: '⛏️', kode: 'DA', kodeDesc: 'Banjarmasin, Banjarbaru', url: 'https://play.google.com/store/apps/details?id=com.bapendakalselprov.infopajak_mobile&hl=id', desc: '⚠️ Cek via web belum tersedia. Gunakan aplikasi Info Pajak Kalsel.', shortcut: 'p', type: 'playstore' },
+                { id: 21, name: 'Nusa Tenggara Timur', emoji: '🦎', kode: 'DH', kodeDesc: 'Kupang, Timor', url: 'https://play.google.com/store/apps/details?id=com.bpadntt.sonto&hl=id', desc: '⚠️ Cek via web belum tersedia. Gunakan aplikasi B\'Sonto Sa.', shortcut: 'a', type: 'playstore' },
+                { id: 22, name: 'Sumatera Barat', emoji: '🌋', kode: 'BA', kodeDesc: 'Padang, Bukittinggi', url: 'https://bapenda.sumbarprov.go.id/content/info_pajak_kendaraan', desc: '⚠️ Web sering error. Coba SIGNAL atau SMS 0811-6941-555.', shortcut: 's', type: 'web-error' }
             ];
 
             let currentView = 'grid';
@@ -540,7 +542,7 @@
 
             document.addEventListener('keydown', function(e) {
                 if (e.target.tagName === 'INPUT') return;
-                const map = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, '6': 5, '7': 6, '8': 7, '9': 8, '0': 9, 'q': 10, 'w': 11, 'e': 12, 'r': 13, 't': 14, 'y': 15, 'u': 16, 'i': 17, 'o': 18, 'p': 19 };
+                const map = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, '6': 5, '7': 6, '8': 7, '9': 8, '0': 9, 'q': 10, 'w': 11, 'e': 12, 'r': 13, 't': 14, 'y': 15, 'u': 16, 'i': 17, 'o': 18, 'p': 19, 'a': 20, 's': 21 };
                 if (e.key in map) {
                     const p = provinces[map[e.key]];
                     if (p) { openInNewTab(p.url, p.name, p.type); e.preventDefault(); }
